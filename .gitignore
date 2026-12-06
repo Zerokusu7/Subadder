@@ -1,0 +1,22 @@
+# 构建目录
+/.build/
+/build/
+/out/
+/CMakeUserPresets.json
+
+# IDE
+/.vs/
+*.user
+*.suo
+*.sln
+*.vcxproj*
+*.xcodeproj
+
+# 第三方工具（自行下载）
+/tools/pluginval/
+/tools/pluginval_Windows.zip
+
+# 临时
+*.log
+*.tmp
+*.png.tmp
